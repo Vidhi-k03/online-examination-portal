@@ -1,0 +1,32 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+ENV/
+env/
+pyvenv.cfg
+Scripts/
+
+# Django / project files
+db.sqlite3
+*.log
+/static/
+media/
+*.pot
+*.pyc
+
+# IDEs / OS
+.vscode/
+.idea/
+*.sublime-*
+Thumbs.db
+.DS_Store
+
+# OneDrive/temp files
+~$*
+
+# Optional: exclude local settings
+local_settings.py
